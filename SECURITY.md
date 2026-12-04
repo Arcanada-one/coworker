@@ -5,13 +5,14 @@ triaged under the Arcanada Ecosystem Security Policy Mandate.
 
 ## Reporting
 
-Preferred channel for public repositories: **GitHub Private Vulnerability
-Reporting** (`Security` tab -> `Report a vulnerability`).
+If this repository shows the `Report a vulnerability` option under its
+`Security` tab, use **GitHub Private Vulnerability Reporting**: the
+report stays private.
 
-Alternative channel: **security@arcanada.ai** with subject prefix
-`[security]`. Encrypt with the PGP key published on
-[keys.openpgp.org](https://keys.openpgp.org) when disclosing exploit
-details.
+Otherwise write to **security@arcanada.ai** with the subject prefix
+`[security]` to make first contact and arrange a secure channel. Do not
+send sensitive details, reproduction steps or credentials in plaintext
+email.
 
 Please do not file public issues for security findings. Reports include:
 
