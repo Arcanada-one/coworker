@@ -20,4 +20,4 @@ jobs:
     if: github.event_name != 'pull_request' || github.event.pull_request.head.repo.full_name == github.repository
     runs-on: [self-hosted, Linux, X64, ci-general]
     steps:
-      - uses: Arcanada-one/shared-workflows/.github/actions/governance-diff-guard@5527b0a485bc243ebdd704c3244b98428f162a81
+      - uses: Arcanada-one/shared-workflows/.github/actions/governance-diff-guard@71ebe6657de467c13a52d9ea85fe7aabc80f7346
