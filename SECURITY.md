@@ -1,7 +1,8 @@
 # Security Policy — coworker
 
-This repository ships within the Arcanada ecosystem. Vulnerabilities are
-triaged under the Arcanada Ecosystem Security Policy Mandate.
+This repository belongs to Arcanada, the Laboratory of Autonomous Systems and
+Technologies (LAST). Vulnerabilities are triaged under the Arcanada Laboratory
+Security Policy Mandate.
 
 ## Reporting
 
@@ -50,7 +51,7 @@ they may publicly disclose without further coordination.
 This repository runs its own `.github/workflows/` pipeline on pull requests
 and on push to the default branch.
 
-Adoption of the **ecosystem reusable security-audit workflow is pending** for
+Adoption of the **laboratory's reusable security-audit workflow is pending** for
 this repository — it is stated here as the target, not as a current control.
 The intended consumer wiring is:
 
@@ -84,7 +85,7 @@ rendered projection and is empty until it is added.
 | _(no entries)_ | | | | | | | |
 
 Re-review dates MUST satisfy `re_review <= last_review + 90 days`.
-Entries past `re_review` raise an ecosystem-wide stale-trigger event
+Entries past `re_review` raise a laboratory-wide stale-trigger event
 (`warn` at zero days overdue, `fatal` at thirty days overdue).
 
 ## Hardening Baseline
@@ -94,8 +95,8 @@ Verified in place for this repository:
 - Branch protection on the default branch, with force-push and branch
   deletion disabled.
 
-Ecosystem baseline this repository works toward (defined by the Arcanada
-Ecosystem Security Policy Mandate — listed as the target, not as a claim that
+Laboratory baseline this repository works toward (defined by the Arcanada
+Laboratory Security Policy Mandate — listed as the target, not as a claim that
 each control is already active here):
 
 - Static analysis on shell, configuration, and CI manifests
@@ -137,6 +138,6 @@ In scope:
 
 Out of scope:
 
-- Other ecosystem services — report to that service's own `SECURITY.md`.
+- Other services of the laboratory — report to that service's own `SECURITY.md`.
 - Findings that require an attacker to already have full root access on the
   host.
