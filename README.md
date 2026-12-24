@@ -258,6 +258,12 @@ Each plugin also keeps its own top-level subcommand (e.g. `coworker rtk enable`)
 - [`docs/release-verification.md`](docs/release-verification.md)
 - [`docs/troubleshooting.md`](docs/troubleshooting.md)
 
+## About
+
+Coworker is a project of the Laboratory of Autonomous Systems and Technologies (LAST), Arcanada: <https://arcanada.ai/en/>. Contact: mail@arcanada.ai.
+
+Status: Live, as shown on the [project page](https://arcanada.ai/en/ecosystem/coworker).
+
 ## License
 
 MIT — see [`LICENSE`](LICENSE).
