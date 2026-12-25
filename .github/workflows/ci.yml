@@ -6,11 +6,15 @@ on:
   pull_request:
     branches: [main]
 
+permissions:
+  contents: read
+
 jobs:
   lint-test:
     # Datarim fork deny: refuse untrusted fork PR code on org self-hosted runners.
     if: github.event_name != 'pull_request' || github.event.pull_request.head.repo.full_name == github.repository
-    runs-on: [self-hosted, Linux, X64, ci-general]
+    runs-on: [self-hosted, linux, public-ci-host]
+    timeout-minutes: 15
     strategy:
       fail-fast: false
       matrix:
@@ -37,7 +41,8 @@ jobs:
 
   audit:
     if: github.event_name != 'pull_request' || github.event.pull_request.head.repo.full_name == github.repository
-    runs-on: [self-hosted, Linux, X64, ci-general]
+    runs-on: [self-hosted, linux, public-ci-host]
+    timeout-minutes: 15
     steps:
       - uses: actions/checkout@v7
       - uses: actions/setup-python@v7
