@@ -21,4 +21,4 @@ jobs:
     runs-on: [self-hosted, linux, public-ci-host]
     timeout-minutes: 15
     steps:
-      - uses: Arcanada-one/shared-workflows/.github/actions/governance-diff-guard@5527b0a485bc243ebdd704c3244b98428f162a81
+      - uses: Arcanada-one/shared-workflows/.github/actions/governance-diff-guard@f2d594e2ec391c6d86a5b8f60ffe90ad5bbd4ec3
